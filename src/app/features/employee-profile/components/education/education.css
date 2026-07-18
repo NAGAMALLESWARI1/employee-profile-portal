@@ -1,0 +1,127 @@
+.education-info-card {
+  background-color: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+}
+
+.education-info-card .card-body {
+  flex: 1 1 auto;
+  padding: 28px;
+}
+
+.card-header-wrap {
+  margin-bottom: 22px;
+  padding-right: 40px;
+  position: relative;
+}
+
+.education-info-card .card-title {
+  color: #1f1f1f;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.edit-icon {
+  align-items: center;
+  background-color: #eeeeee;
+  border: 1px solid #e3e3e3;
+  border-radius: 50%;
+  display: inline-flex;
+  height: 26px;
+  justify-content: center;
+  line-height: 1;
+  position: absolute;
+  right: 0;
+  text-decoration: none;
+  top: 0;
+  width: 26px;
+}
+
+.edit-icon:hover,
+.edit-icon:focus {
+  background-color: #ff9b44;
+  border-color: #ff9b44;
+}
+
+.edit-box {
+  border: 1.5px solid #777777;
+  border-radius: 1px;
+  display: block;
+  height: 10px;
+  width: 8px;
+}
+
+.edit-icon:hover .edit-box,
+.edit-icon:focus .edit-box {
+  border-color: #ffffff;
+}
+
+.timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.timeline-list::before {
+  background-color: #e3e3e3;
+  bottom: 8px;
+  content: '';
+  left: 8px;
+  position: absolute;
+  top: 8px;
+  width: 2px;
+}
+
+.timeline-item {
+  margin-bottom: 30px;
+  padding-left: 32px;
+  position: relative;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-item::before {
+  background-color: #cccccc;
+  border-radius: 50%;
+  content: '';
+  height: 10px;
+  left: 4px;
+  position: absolute;
+  top: 5px;
+  width: 10px;
+  z-index: 1;
+}
+
+.timeline-title {
+  color: #333333;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: 0 0 6px;
+}
+
+.timeline-subtitle {
+  color: #666666;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  margin: 0 0 4px;
+}
+
+.timeline-date {
+  color: #999999;
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+}

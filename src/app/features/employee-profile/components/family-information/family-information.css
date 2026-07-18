@@ -1,0 +1,127 @@
+.family-info-card {
+  background-color: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  height: auto;   
+}
+
+.family-info-card .card-body {
+  flex: 1 1 auto;
+  padding: 28px;
+}
+
+.card-header-wrap {
+  margin-bottom: 22px;
+  padding-right: 36px;
+  position: relative;
+}
+
+.family-info-card .card-title {
+  color: #1f1f1f;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.edit-icon {
+  align-items: center;
+  background-color: #eeeeee;
+  border: 1px solid #e3e3e3;
+  border-radius: 50%;
+  display: inline-flex;
+  height: 26px;
+  justify-content: center;
+  line-height: 1;
+  position: absolute;
+  right: 0;
+  text-decoration: none;
+  top: 0;
+  width: 26px;
+}
+
+.edit-icon:hover,
+.edit-icon:focus {
+  background-color: #ff9b44;
+  border-color: #ff9b44;
+}
+
+.edit-box {
+  border: 1.5px solid #777777;
+  border-radius: 1px;
+  display: block;
+  height: 10px;
+  width: 8px;
+}
+
+.edit-icon:hover .edit-box,
+.edit-icon:focus .edit-box {
+  border-color: #ffffff;
+}
+
+.table-responsive {
+  margin: 0 -28px;
+}
+
+.family-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.family-table thead th {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e3e3e3;
+  border-top: 0;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 14px 20px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.family-table tbody td {
+  border-bottom: 1px solid #e3e3e3;
+  border-top: 0;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  padding: 18px 20px;
+  vertical-align: middle;
+}
+
+.family-table tbody td.phone-number {
+  color: #333333;
+}
+
+.family-table tbody tr:last-child td {
+  border-bottom: 1px solid #e3e3e3;
+}
+
+.action-icon {
+  align-items: center;
+  color: #009efb;
+  display: inline-flex;
+  gap: 1px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.action-icon:hover,
+.action-icon:focus {
+  color: #009efb;
+}
+
+.action-icon .bi-three-dots-vertical {
+  font-size: 16px;
+}
+
+.action-icon .bi-caret-down-fill {
+  font-size: 8px;
+}

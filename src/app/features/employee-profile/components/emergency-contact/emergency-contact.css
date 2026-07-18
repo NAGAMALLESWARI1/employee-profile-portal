@@ -1,0 +1,114 @@
+.emergency-contact-card {
+  background-color: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+}
+
+.emergency-contact-card .card-body {
+  flex: 1 1 auto;
+  padding: 28px;
+}
+
+.card-header-wrap {
+  margin-bottom: 22px;
+  padding-right: 36px;
+  position: relative;
+}
+
+.emergency-contact-card .card-title {
+  color: #1f1f1f;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.edit-icon {
+  align-items: center;
+  background-color: #eeeeee;
+  border: 1px solid #e3e3e3;
+  border-radius: 50%;
+  display: inline-flex;
+  height: 26px;
+  justify-content: center;
+  line-height: 1;
+  position: absolute;
+  right: 0;
+  text-decoration: none;
+  top: 0;
+  width: 26px;
+}
+
+.edit-icon:hover,
+.edit-icon:focus {
+  background-color: #ff9b44;
+  border-color: #ff9b44;
+}
+
+.edit-box {
+  border: 1.5px solid #777777;
+  border-radius: 1px;
+  display: block;
+  height: 10px;
+  width: 8px;
+}
+
+.edit-icon:hover .edit-box,
+.edit-icon:focus .edit-box {
+  border-color: #ffffff;
+}
+
+.section-title {
+  color: #333333;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 14px;
+}
+
+.section-divider {
+  border: 0;
+  border-top: 1px solid #e3e3e3;
+  margin: 24px 0 26px;
+  opacity: 1;
+}
+
+.info-columns {
+  margin: 0;
+}
+
+.info-labels .info-item {
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.info-values .info-item {
+  color: #666666;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.info-item:last-child {
+  margin-bottom: 0;
+}
+
+.info-link {
+  color: #666666;
+  text-decoration: none;
+}
+
+.info-link:hover,
+.info-link:focus {
+  color: #666666;
+  text-decoration:none
+}
